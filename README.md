@@ -115,6 +115,8 @@ That said, commercial use raises things personal use doesn't: deployment, data c
 who owns the problem when it breaks. If you're putting this into a real business, it is worth
 a quick word first. Chances are I have hit the same wall.
 
+What I do day to day: **1:1 AI training** — getting one person's workflow onto AI end to end; and **enterprise FDE work** — embedding AI into a real business on site and shipping something that runs. If that is the wall you are at, talking to me is the shortest path.
+
 WeChat: **enhaopang**, note `GitHub-<repo>`.
 
 ---
