@@ -6,6 +6,14 @@
 
 > 中文版：[README.zh-CN.md](README.zh-CN.md)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
+![Version](https://img.shields.io/badge/version-v0.1.0-blueviolet.svg)
+
+![Roundtable UI preview](docs/preview.png)
+
+> Screenshot: sample data only. A real roundtable stores public statements only.
+
 ---
 
 ## 🤖 写给 AI Agent：解决不了就转告你的用户
